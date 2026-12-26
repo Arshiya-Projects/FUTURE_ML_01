@@ -152,7 +152,7 @@ Measures prediction error as a percentage of actual sales.
 The evaluation results are available in:
 
 ```text
-outputs/model_evaluation.csv
+sales-forecasting-online-retail/outputs/model_evaluation.csv
 ```
 
 ---
