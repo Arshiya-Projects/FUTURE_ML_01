@@ -195,7 +195,7 @@ The Tableau dashboard presents the forecasting results in a business-friendly fo
 
 Dashboard screenshot:
 
-![Sales Forecasting Dashboard](tableau/sales_forecasting_dashboard.png)
+![Sales Forecasting Dashboard](sales-forecasting-online-retail/tableau/sales_forecasting_dashboard.png)
 
 ---
 
