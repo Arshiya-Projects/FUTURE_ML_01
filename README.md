@@ -163,19 +163,19 @@ sales-forecasting-online-retail/outputs/model_evaluation.csv
 
 Shows the overall monthly sales trend.
 
-![Monthly Sales](visualizations/monthly_sales.png)
+![Monthly Sales](sales-forecasting-online-retail/visualisations/monthly_sales.png)
 
 ### Actual vs Predicted Sales
 
 Compares actual sales with the model's predicted sales during the testing period.
 
-![Actual vs Predicted](visualizations/actual_vs_predicted.png)
+![Actual vs Predicted](sales-forecasting-online-retail/visualisations/actual_vs_predicted.png)
 
 ### Future Sales Forecast
 
 Shows historical sales together with the forecast for the next six months.
 
-![Future Forecast](visualizations/future_forecast.png)
+![Future Forecast](sales-forecasting-online-retail/visualisations/future_forecast.png)
 
 ---
 
