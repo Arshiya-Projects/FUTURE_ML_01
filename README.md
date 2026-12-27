@@ -254,7 +254,7 @@ sales-forecasting-online-retail/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/sales-forecasting-online-retail.git
+git clone https://github.com/Arshiya-Projects/FUTURE_ML_01
 ```
 
 ### 2. Open the project folder
